@@ -1,0 +1,13 @@
+{
+  "name": "worktool-backend",
+  "version": "1.0.0",
+  "description": "Management backend for WorkTool",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.20.0",
+    "ws": "^8.18.0"
+  }
+}
